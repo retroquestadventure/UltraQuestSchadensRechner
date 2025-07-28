@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">test</string>
+
+    <string-array name="faehigkeiten">
+        <item>-</item>
+        <item>Rundumschlag</item>
+        <item>Sturmangriff</item>
+    </string-array>
+
+    <string-array name="faehigkeiten2">
+        <item>-</item>
+        <item>Rundumschlag</item>
+        <item>Sturmangriff</item>
+    </string-array>
+
+</resources>
