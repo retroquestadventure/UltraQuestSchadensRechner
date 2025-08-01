@@ -1,0 +1,2 @@
+# UltraQuestSchadensRechner
+Schadensberechungshilfe für das Brettspiel UltraQuest
